@@ -1,0 +1,10 @@
+.venv/
+data/
+build/
+dist/
+__pycache__/
+*.pyc
+.vscode/
+.ruff_cache/
+*.backup
+*.orig

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF9D6"/>
+      <stop offset="1" stop-color="#FFE9A3"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="8" width="108" height="112" rx="22" fill="url(#paper)" stroke="#E8C86A" stroke-width="3"/>
+  <path d="M22 30h84v66a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14z" fill="url(#glass)"/>
+  <rect x="30" y="36" width="52" height="7" rx="3.5" fill="#6A6152" opacity="0.75"/>
+  <rect x="30" y="54" width="68" height="7" rx="3.5" fill="#6A6152" opacity="0.45"/>
+  <rect x="30" y="72" width="44" height="7" rx="3.5" fill="#6A6152" opacity="0.45"/>
+  <circle cx="92" cy="24" r="16" fill="#FF8A65"/>
+  <circle cx="92" cy="24" r="16" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.85"/>
+  <path d="M92 15v9l6 4" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
