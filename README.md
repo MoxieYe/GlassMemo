@@ -1,8 +1,28 @@
 # 琉璃便签 GlassMemo
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#系统要求)
+[![Platform](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)](#系统要求)
+
 半透明毛玻璃风格的桌面便签，支持多便签、颜色与透明度自定义、时间提醒与重复日程、托盘常驻和开机自启动。
 
 基于 PySide6（Qt 6），全部代码与数据都在项目目录内，不依赖云端服务。
+
+## 下载
+
+| 平台 | 文件 | 说明 |
+| --- | --- | --- |
+| Linux x86_64 | [GlassMemo-1.0.0-x86_64.AppImage](https://github.com/MoxieYe/GlassMemo/releases/latest) | 免安装，单个文件直接运行 |
+
+从 [Releases](https://github.com/MoxieYe/GlassMemo/releases) 页面下载后：
+
+```bash
+chmod +x GlassMemo-1.0.0-x86_64.AppImage
+./GlassMemo-1.0.0-x86_64.AppImage
+```
+
+没有 FUSE 的环境用 `TMPDIR=/tmp APPIMAGE_EXTRACT_AND_RUN=1 ./GlassMemo-1.0.0-x86_64.AppImage` 运行。
+也可以按下面的「快速开始」用源码运行。
 
 ## 功能一览
 
